@@ -1,22 +1,26 @@
 {
-  "generated_at": "2026-11-29T15:11:17.044128+00:00",
+  "generated_at": "2026-11-29T23:45:05.942182+00:00",
   "results": [
     {
-      "ticker": "HRHO.CA",
-      "name": "EFG Hermes Holding",
-      "sector": "Financial Services",
-      "price": 26.979999542236328,
-      "momentum_1m": 13.361346248381366,
-      "momentum_3m": 5.0214051434858575,
-      "volatility": 29.323016969902966,
-      "avg_volume": 4094436.1,
-      "trailing_pe": 8.320463,
-      "dividend_yield": 1.31008485,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 69.0,
-      "blurb": "Ranks high on solid recent momentum (+13.4%) and strong 3-month momentum (+5.0%)."
+      "ticker": "COMI.CA",
+      "name": "Commercial International Bank",
+      "sector": "Banks",
+      "price": 124.25,
+      "momentum_1m": 3.6280220339965474,
+      "momentum_3m": -10.028968494855873,
+      "volatility": 21.481080828310866,
+      "avg_volume": 3645678.1,
+      "trailing_pe": 4.117647,
+      "dividend_yield": 7.444168600000001,
+      "sentiment_score": 100.0,
+      "article_count": 3,
+      "top_headlines": [
+        "Gulf Markets Rise As Saudi Stocks Gain, Egypt Advances - Forbes Middle East",
+        "Commercial International Bank (Egypt) S.A.E. (EGS60121C018.CA) Seasonal returns chart - Yahoo Finance UK",
+        "Commercial International Bank Egypt (CIB)E (CASE:COMI) Stock Forecast & Analyst Predictions - Simply Wall St"
+      ],
+      "score": 70.0,
+      "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
     },
     {
       "ticker": "ETEL.CA",
@@ -32,8 +36,25 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 69.0,
+      "score": 67.7,
       "blurb": "Ranks high on strong 3-month momentum (+17.0%) and attractive valuation (P/E 2.0)."
+    },
+    {
+      "ticker": "HRHO.CA",
+      "name": "EFG Hermes Holding",
+      "sector": "Financial Services",
+      "price": 26.979999542236328,
+      "momentum_1m": 13.361346248381366,
+      "momentum_3m": 5.0214051434858575,
+      "volatility": 29.323016969902966,
+      "avg_volume": 4094436.1,
+      "trailing_pe": 8.320463,
+      "dividend_yield": 1.31008485,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 67.4,
+      "blurb": "Ranks high on solid recent momentum (+13.4%) and strong 3-month momentum (+5.0%)."
     },
     {
       "ticker": "AMOC.CA",
@@ -49,7 +70,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 67.8,
+      "score": 66.6,
       "blurb": "Ranks high on a high dividend yield (8.8%) and strong trading liquidity."
     },
     {
@@ -61,35 +82,13 @@
       "momentum_3m": -5.81694021465422,
       "volatility": 30.636856637633088,
       "avg_volume": 1393773.3333333333,
-      "trailing_pe": 7.29097,
+      "trailing_pe": 7.2666664,
       "dividend_yield": 13.418078,
       "sentiment_score": 0.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Eastern Company stock reports nine-month results in EGX filing - ad-hoc-news.de"
-      ],
-      "score": 65.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 63.2,
       "blurb": "Ranks high on a high dividend yield (13.4%) and low price volatility."
-    },
-    {
-      "ticker": "COMI.CA",
-      "name": "Commercial International Bank",
-      "sector": "Banks",
-      "price": 124.25,
-      "momentum_1m": 3.6280220339965474,
-      "momentum_3m": -10.028968494855873,
-      "volatility": 21.481080828310866,
-      "avg_volume": 3645678.1,
-      "trailing_pe": 4.117647,
-      "dividend_yield": 7.444168600000001,
-      "sentiment_score": 0.0,
-      "article_count": 2,
-      "top_headlines": [
-        "Commercial International Bank (Egypt) S.A.E. (EGS60121C018.CA) Seasonal returns chart - Yahoo Finance UK",
-        "Commercial International Bank Egypt (CIB)E (CASE:COMI) Stock Forecast & Analyst Predictions - Simply Wall St"
-      ],
-      "score": 64.0,
-      "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
     },
     {
       "ticker": "CCAP.CA",
@@ -105,7 +104,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 63.0,
+      "score": 61.9,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
     },
     {
@@ -117,7 +116,7 @@
       "momentum_3m": -0.9845312285075347,
       "volatility": 44.9938984032885,
       "avg_volume": 601282.3666666667,
-      "trailing_pe": 4.2907805,
+      "trailing_pe": 4.260564,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 2,
@@ -125,27 +124,45 @@
         "Arabian Cement stock: EUR22m mill plan gains preliminary approval - ad-hoc-news.de",
         "Arabian Cement stock posts 20.2% nine-month net income rise - ad-hoc-news.de"
       ],
-      "score": 61.1,
+      "score": 59.9,
       "blurb": "Ranks high on positive recent news (2 articles) and strong 3-month momentum (-1.0%)."
     },
     {
-      "ticker": "RAYA.CA",
-      "name": "Raya Holding",
-      "sector": "Technology",
-      "price": 6.059999942779541,
-      "momentum_1m": 10.989009165578656,
-      "momentum_3m": -15.950070586448861,
-      "volatility": 45.21446598115015,
-      "avg_volume": 4706626.966666667,
-      "trailing_pe": 3.6491227,
+      "ticker": "CIEB.CA",
+      "name": "Credit Agricole Egypt",
+      "sector": "Banks",
+      "price": 22.6299991607666,
+      "momentum_1m": 0.7120598678301615,
+      "momentum_3m": -8.417644681391723,
+      "volatility": 24.84328950974718,
+      "avg_volume": 364441.3,
+      "trailing_pe": 3.9609377,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 1,
+      "article_count": 2,
       "top_headlines": [
-        "Egyptian tycoon Medhat Khalil's Aman Holding weighs 20% IPO as revenue rises 23% - Billionaires.Africa"
+        "Celebrating 20 years in Egypt Cr\u00e9dit Agricole Egypt launches its new campaign The News You Pay for Today, Tomorrow Equals Gold - Zawya",
+        "Cr\u00e9dit Agricole Egypt celebrates 20 years of success in the Egyptian market - Zawya"
       ],
-      "score": 58.7,
-      "blurb": "Ranks high on positive recent news (1 articles) and solid recent momentum (+11.0%)."
+      "score": 57.8,
+      "blurb": "Ranks high on low price volatility and positive recent news (2 articles)."
+    },
+    {
+      "ticker": "EFIH.CA",
+      "name": "e-Finance Investment Group",
+      "sector": "Fintech",
+      "price": 24.610000610351562,
+      "momentum_1m": 11.762034962513933,
+      "momentum_3m": 5.396146502343346,
+      "volatility": 40.21520502994706,
+      "avg_volume": 2436911.8,
+      "trailing_pe": 33.533333,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 54.4,
+      "blurb": "Ranks high on strong 3-month momentum (+5.4%) and solid recent momentum (+11.8%)."
     },
     {
       "ticker": "ADIB.CA",
@@ -163,25 +180,8 @@
       "top_headlines": [
         "Abu Dhabi Islamic Bank Egypt stock: 9-month profit rises 22.8% - ad-hoc-news.de"
       ],
-      "score": 55.7,
+      "score": 53.9,
       "blurb": "Ranks high on positive recent news (1 articles) and low price volatility."
-    },
-    {
-      "ticker": "EFIH.CA",
-      "name": "e-Finance Investment Group",
-      "sector": "Fintech",
-      "price": 24.610000610351562,
-      "momentum_1m": 11.762034962513933,
-      "momentum_3m": 5.396146502343346,
-      "volatility": 40.21520502994706,
-      "avg_volume": 2436911.8,
-      "trailing_pe": 33.533333,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 55.6,
-      "blurb": "Ranks high on strong 3-month momentum (+5.4%) and solid recent momentum (+11.8%)."
     },
     {
       "ticker": "HELI.CA",
@@ -192,14 +192,14 @@
       "momentum_3m": -19.745219525200174,
       "volatility": 40.77597846210219,
       "avg_volume": 10178067.4,
-      "trailing_pe": 3.8289962,
+      "trailing_pe": 3.800738,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 1,
       "top_headlines": [
         "Heliopolis Housing stock: Nine-month net profit more than doubles - ad-hoc-news.de"
       ],
-      "score": 55.5,
+      "score": 53.6,
       "blurb": "Ranks high on strong trading liquidity and positive recent news (1 articles)."
     },
     {
@@ -216,7 +216,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 54.4,
+      "score": 52.5,
       "blurb": "Ranks high on low price volatility and strong trading liquidity."
     },
     {
@@ -228,7 +228,7 @@
       "momentum_3m": -7.443329406213072,
       "volatility": 40.94109891464955,
       "avg_volume": 1305800.5,
-      "trailing_pe": 5.0362697,
+      "trailing_pe": 5.580861,
       "dividend_yield": 10.1608805,
       "sentiment_score": 0.0,
       "article_count": 2,
@@ -236,25 +236,44 @@
         "Abu Qir Fertilizers Faces Temporary Gas Price Hike Through Year-End 2026 - Egypt Oil & Gas",
         "Egypt's Abu Qir Fertilizers confirms gas price hike through year-end - Energy - Business - Ahram Online"
       ],
-      "score": 53.0,
+      "score": 51.1,
       "blurb": "Ranks high on a high dividend yield (10.2%) and strong 3-month momentum (-7.4%)."
     },
     {
-      "ticker": "CIEB.CA",
-      "name": "Credit Agricole Egypt",
-      "sector": "Banks",
-      "price": 22.6299991607666,
-      "momentum_1m": 0.7120598678301615,
-      "momentum_3m": -8.417644681391723,
-      "volatility": 24.84328950974718,
-      "avg_volume": 364441.3,
-      "trailing_pe": 3.9609377,
+      "ticker": "RAYA.CA",
+      "name": "Raya Holding",
+      "sector": "Technology",
+      "price": 6.059999942779541,
+      "momentum_1m": 10.989009165578656,
+      "momentum_3m": -15.950070586448861,
+      "volatility": 45.21446598115015,
+      "avg_volume": 4706626.966666667,
+      "trailing_pe": 3.6491227,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 51.6,
-      "blurb": "Ranks high on low price volatility and attractive valuation (P/E 4.0)."
+      "score": 49.2,
+      "blurb": "Ranks high on solid recent momentum (+11.0%) and attractive valuation (P/E 3.6)."
+    },
+    {
+      "ticker": "TMGH.CA",
+      "name": "Talaat Moustafa Group",
+      "sector": "Real Estate",
+      "price": 79.23999786376953,
+      "momentum_1m": -1.1353757264939701,
+      "momentum_3m": -17.629937237521453,
+      "volatility": 25.901248297270346,
+      "avg_volume": 2938511.2,
+      "trailing_pe": 7.6416335,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Talaat Moustafa Group stock: 9M revenue rises 24% to EGP 47.6bn - ad-hoc-news.de"
+      ],
+      "score": 47.4,
+      "blurb": "Ranks high on low price volatility and positive recent news (1 articles)."
     },
     {
       "ticker": "EGAL.CA",
@@ -272,7 +291,7 @@
       "top_headlines": [
         "Misr Life\u2019s long-awaited EGX offering is set for December - EnterpriseAM"
       ],
-      "score": 47.0,
+      "score": 45.2,
       "blurb": "Ranks high on attractive valuation (P/E 2.7) and low price volatility."
     },
     {
@@ -289,42 +308,25 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 45.0,
+      "score": 43.8,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
     },
     {
-      "ticker": "SKPC.CA",
-      "name": "Sidi Kerir Petrochemicals",
-      "sector": "Chemicals",
-      "price": 14.699999809265137,
-      "momentum_1m": 0.5471951048718893,
-      "momentum_3m": -15.175996110901814,
-      "volatility": 34.94251798825473,
-      "avg_volume": 2310711.6666666665,
-      "trailing_pe": 35.44156,
-      "dividend_yield": 1.8587360000000002,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 44.2,
-      "blurb": "Ranks high on a high dividend yield (1.9%) and low price volatility."
-    },
-    {
-      "ticker": "SWDY.CA",
-      "name": "Elsewedy Electric",
-      "sector": "Industrials",
-      "price": 115.93000030517578,
-      "momentum_1m": 2.5929206240493663,
-      "momentum_3m": -8.086892230520348,
-      "volatility": 48.265357206354864,
-      "avg_volume": 425044.0,
-      "trailing_pe": 5.7045455,
+      "ticker": "ISPH.CA",
+      "name": "Ibnsina Pharma",
+      "sector": "Healthcare",
+      "price": 10.170000076293945,
+      "momentum_1m": 3.144020592401997,
+      "momentum_3m": -20.25336712837975,
+      "volatility": 46.93326161139842,
+      "avg_volume": 5408594.233333333,
+      "trailing_pe": 3.5,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 44.0,
-      "blurb": "Ranks high on strong 3-month momentum (-8.1%) and solid recent momentum (+2.6%)."
+      "score": 43.5,
+      "blurb": "Ranks high on attractive valuation (P/E 3.5) and strong trading liquidity."
     },
     {
       "ticker": "EFID.CA",
@@ -346,44 +348,42 @@
         "Edita Food Industries Company (S.A.E) (CASE:EFID) Stock Forecast & Analyst Predictions - Simply Wall St",
         "Edita\u2019s Q3 profit jumps 41.5% on record sales - Dailynewsegypt"
       ],
-      "score": 43.3,
+      "score": 42.7,
       "blurb": "Ranks high on solid recent momentum (+21.7%) and positive recent news (6 articles)."
     },
     {
-      "ticker": "TMGH.CA",
-      "name": "Talaat Moustafa Group",
-      "sector": "Real Estate",
-      "price": 79.23999786376953,
-      "momentum_1m": -1.1353757264939701,
-      "momentum_3m": -17.629937237521453,
-      "volatility": 25.901248297270346,
-      "avg_volume": 2938511.2,
-      "trailing_pe": 7.6416335,
+      "ticker": "SKPC.CA",
+      "name": "Sidi Kerir Petrochemicals",
+      "sector": "Chemicals",
+      "price": 14.699999809265137,
+      "momentum_1m": 0.5471951048718893,
+      "momentum_3m": -15.175996110901814,
+      "volatility": 34.94251798825473,
+      "avg_volume": 2310711.6666666665,
+      "trailing_pe": 35.44156,
+      "dividend_yield": 1.8587360000000002,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 42.2,
+      "blurb": "Ranks high on a high dividend yield (1.9%) and low price volatility."
+    },
+    {
+      "ticker": "SWDY.CA",
+      "name": "Elsewedy Electric",
+      "sector": "Industrials",
+      "price": 115.93000030517578,
+      "momentum_1m": 2.5929206240493663,
+      "momentum_3m": -8.086892230520348,
+      "volatility": 48.265357206354864,
+      "avg_volume": 425044.0,
+      "trailing_pe": 5.7045455,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 42.0,
-      "blurb": "Ranks high on low price volatility and strong trading liquidity."
-    },
-    {
-      "ticker": "ISPH.CA",
-      "name": "Ibnsina Pharma",
-      "sector": "Healthcare",
-      "price": 10.170000076293945,
-      "momentum_1m": 3.144020592401997,
-      "momentum_3m": -20.25336712837975,
-      "volatility": 46.93326161139842,
-      "avg_volume": 5408594.233333333,
-      "trailing_pe": 3.5,
-      "dividend_yield": 0.0,
-      "sentiment_score": -100.0,
-      "article_count": 1,
-      "top_headlines": [
-        "From Cairo to Riyadh, boards are buying their own shares back as the regional selloff deepens - EnterpriseAM"
-      ],
-      "score": 39.8,
-      "blurb": "Ranks high on attractive valuation (P/E 3.5) and strong trading liquidity."
+      "score": 42.1,
+      "blurb": "Ranks high on strong 3-month momentum (-8.1%) and solid recent momentum (+2.6%)."
     },
     {
       "ticker": "MFPC.CA",
@@ -394,33 +394,13 @@
       "momentum_3m": -9.960841003495036,
       "volatility": 39.22180072922252,
       "avg_volume": 1797185.7333333334,
-      "trailing_pe": 8.111111,
+      "trailing_pe": 8.021977,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 39.4,
-      "blurb": "Ranks high on strong 3-month momentum (-10.0%) and low price volatility."
-    },
-    {
-      "ticker": "JUFO.CA",
-      "name": "Juhayna Food Industries",
-      "sector": "Consumer Goods",
-      "price": 21.719999313354492,
-      "momentum_1m": -5.565220376719604,
-      "momentum_3m": -20.700986501068787,
-      "volatility": 49.057834000991,
-      "avg_volume": 1044428.9333333333,
-      "trailing_pe": 10.337016,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 2,
-      "top_headlines": [
-        "Juhayna Food IndustriesE (CASE:JUFO) - Stock Analysis - Simply Wall St",
-        "Juhayna stock: Nine-month net profit jumps 60.1% in 2026 - ad-hoc-news.de"
-      ],
-      "score": 31.7,
-      "blurb": "Ranks high on positive recent news (2 articles)."
+      "score": 37.3,
+      "blurb": "No single standout factor; ranks mid-pack across the board."
     },
     {
       "ticker": "ORHD.CA",
@@ -431,14 +411,14 @@
       "momentum_3m": -75.1781468218134,
       "volatility": 106.1177840696063,
       "avg_volume": 9525358.133333333,
-      "trailing_pe": 9.308219,
+      "trailing_pe": 9.244898,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 1,
       "top_headlines": [
         "Egypt Stocks: Research Stocks from Egypt Stock Market - GuruFocus"
       ],
-      "score": 31.0,
+      "score": 29.6,
       "blurb": "Ranks high on strong trading liquidity and solid recent momentum (+9.4%)."
     },
     {
@@ -455,7 +435,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 27.4,
+      "score": 26.5,
       "blurb": "Ranks high on strong trading liquidity."
     },
     {
@@ -472,7 +452,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 21.8,
+      "score": 20.6,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     }
   ]
