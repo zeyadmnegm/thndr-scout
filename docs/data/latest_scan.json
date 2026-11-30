@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:45:05.942182+00:00",
+  "generated_at": "2026-11-30T06:32:35.347572+00:00",
   "results": [
     {
       "ticker": "COMI.CA",
@@ -10,7 +10,7 @@
       "momentum_3m": -10.028968494855873,
       "volatility": 21.481080828310866,
       "avg_volume": 3645678.1,
-      "trailing_pe": 4.117647,
+      "trailing_pe": 4.144972,
       "dividend_yield": 7.444168600000001,
       "sentiment_score": 100.0,
       "article_count": 3,
@@ -19,25 +19,8 @@
         "Commercial International Bank (Egypt) S.A.E. (EGS60121C018.CA) Seasonal returns chart - Yahoo Finance UK",
         "Commercial International Bank Egypt (CIB)E (CASE:COMI) Stock Forecast & Analyst Predictions - Simply Wall St"
       ],
-      "score": 70.0,
+      "score": 70.9,
       "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
-    },
-    {
-      "ticker": "ETEL.CA",
-      "name": "Telecom Egypt",
-      "sector": "Telecom",
-      "price": 135.89999389648438,
-      "momentum_1m": 11.283975466736562,
-      "momentum_3m": 16.993792710092738,
-      "volatility": 40.93498115829103,
-      "avg_volume": 2114372.6,
-      "trailing_pe": 2.0191004,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 67.7,
-      "blurb": "Ranks high on strong 3-month momentum (+17.0%) and attractive valuation (P/E 2.0)."
     },
     {
       "ticker": "HRHO.CA",
@@ -48,13 +31,30 @@
       "momentum_3m": 5.0214051434858575,
       "volatility": 29.323016969902966,
       "avg_volume": 4094436.1,
-      "trailing_pe": 8.320463,
+      "trailing_pe": 8.288462,
       "dividend_yield": 1.31008485,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 67.4,
+      "score": 68.1,
       "blurb": "Ranks high on solid recent momentum (+13.4%) and strong 3-month momentum (+5.0%)."
+    },
+    {
+      "ticker": "ETEL.CA",
+      "name": "Telecom Egypt",
+      "sector": "Telecom",
+      "price": 135.89999389648438,
+      "momentum_1m": 11.283975466736562,
+      "momentum_3m": 16.993792710092738,
+      "volatility": 40.93498115829103,
+      "avg_volume": 2114372.6,
+      "trailing_pe": 2.0354037,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 68.1,
+      "blurb": "Ranks high on strong 3-month momentum (+17.0%) and attractive valuation (P/E 2.0)."
     },
     {
       "ticker": "AMOC.CA",
@@ -65,12 +65,14 @@
       "momentum_3m": 4.895108742634546,
       "volatility": 45.63568590563926,
       "avg_volume": 10026005.1,
-      "trailing_pe": 2.8917196,
+      "trailing_pe": 2.8734176,
       "dividend_yield": 8.791208000000001,
       "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 66.6,
+      "article_count": 1,
+      "top_headlines": [
+        "Alexandria Mineral Oils Company Reports Earnings Results for the Nine Months Ended September 30, 2026 - marketscreener.com"
+      ],
+      "score": 66.9,
       "blurb": "Ranks high on a high dividend yield (8.8%) and strong trading liquidity."
     },
     {
@@ -82,12 +84,12 @@
       "momentum_3m": -5.81694021465422,
       "volatility": 30.636856637633088,
       "avg_volume": 1393773.3333333333,
-      "trailing_pe": 7.2666664,
+      "trailing_pe": 7.29097,
       "dividend_yield": 13.418078,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 63.2,
+      "score": 64.1,
       "blurb": "Ranks high on a high dividend yield (13.4%) and low price volatility."
     },
     {
@@ -99,12 +101,12 @@
       "momentum_3m": -4.498273692804188,
       "volatility": 38.62920422848807,
       "avg_volume": 64213849.0,
-      "trailing_pe": 2.682927,
+      "trailing_pe": 2.7160494,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 61.9,
+      "score": 62.1,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
     },
     {
@@ -119,13 +121,14 @@
       "trailing_pe": 4.260564,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 2,
+      "article_count": 3,
       "top_headlines": [
+        "Arabian Cement stock: Nine-month net profit rises 20.2% - ad-hoc-news.de",
         "Arabian Cement stock: EUR22m mill plan gains preliminary approval - ad-hoc-news.de",
         "Arabian Cement stock posts 20.2% nine-month net income rise - ad-hoc-news.de"
       ],
-      "score": 59.9,
-      "blurb": "Ranks high on positive recent news (2 articles) and strong 3-month momentum (-1.0%)."
+      "score": 60.5,
+      "blurb": "Ranks high on positive recent news (3 articles) and strong 3-month momentum (-1.0%)."
     },
     {
       "ticker": "CIEB.CA",
@@ -136,7 +139,7 @@
       "momentum_3m": -8.417644681391723,
       "volatility": 24.84328950974718,
       "avg_volume": 364441.3,
-      "trailing_pe": 3.9609377,
+      "trailing_pe": 4.0079055,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 2,
@@ -144,25 +147,8 @@
         "Celebrating 20 years in Egypt Cr\u00e9dit Agricole Egypt launches its new campaign The News You Pay for Today, Tomorrow Equals Gold - Zawya",
         "Cr\u00e9dit Agricole Egypt celebrates 20 years of success in the Egyptian market - Zawya"
       ],
-      "score": 57.8,
+      "score": 58.5,
       "blurb": "Ranks high on low price volatility and positive recent news (2 articles)."
-    },
-    {
-      "ticker": "EFIH.CA",
-      "name": "e-Finance Investment Group",
-      "sector": "Fintech",
-      "price": 24.610000610351562,
-      "momentum_1m": 11.762034962513933,
-      "momentum_3m": 5.396146502343346,
-      "volatility": 40.21520502994706,
-      "avg_volume": 2436911.8,
-      "trailing_pe": 33.533333,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 54.4,
-      "blurb": "Ranks high on strong 3-month momentum (+5.4%) and solid recent momentum (+11.8%)."
     },
     {
       "ticker": "ADIB.CA",
@@ -180,7 +166,7 @@
       "top_headlines": [
         "Abu Dhabi Islamic Bank Egypt stock: 9-month profit rises 22.8% - ad-hoc-news.de"
       ],
-      "score": 53.9,
+      "score": 55.1,
       "blurb": "Ranks high on positive recent news (1 articles) and low price volatility."
     },
     {
@@ -199,8 +185,25 @@
       "top_headlines": [
         "Heliopolis Housing stock: Nine-month net profit more than doubles - ad-hoc-news.de"
       ],
-      "score": 53.6,
+      "score": 54.9,
       "blurb": "Ranks high on strong trading liquidity and positive recent news (1 articles)."
+    },
+    {
+      "ticker": "EFIH.CA",
+      "name": "e-Finance Investment Group",
+      "sector": "Fintech",
+      "price": 24.610000610351562,
+      "momentum_1m": 11.762034962513933,
+      "momentum_3m": 5.396146502343346,
+      "volatility": 40.21520502994706,
+      "avg_volume": 2436911.8,
+      "trailing_pe": 33.533333,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 54.7,
+      "blurb": "Ranks high on strong 3-month momentum (+5.4%) and solid recent momentum (+11.8%)."
     },
     {
       "ticker": "FWRY.CA",
@@ -216,7 +219,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 52.5,
+      "score": 53.5,
       "blurb": "Ranks high on low price volatility and strong trading liquidity."
     },
     {
@@ -236,8 +239,27 @@
         "Abu Qir Fertilizers Faces Temporary Gas Price Hike Through Year-End 2026 - Egypt Oil & Gas",
         "Egypt's Abu Qir Fertilizers confirms gas price hike through year-end - Energy - Business - Ahram Online"
       ],
-      "score": 51.1,
+      "score": 52.1,
       "blurb": "Ranks high on a high dividend yield (10.2%) and strong 3-month momentum (-7.4%)."
+    },
+    {
+      "ticker": "SWDY.CA",
+      "name": "Elsewedy Electric",
+      "sector": "Industrials",
+      "price": 115.93000030517578,
+      "momentum_1m": 2.5929206240493663,
+      "momentum_3m": -8.086892230520348,
+      "volatility": 48.265357206354864,
+      "avg_volume": 425044.0,
+      "trailing_pe": 5.7045455,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Elsewedy Electric stock: Qatar JV wins QAR500 million deal - ad-hoc-news.de"
+      ],
+      "score": 50.9,
+      "blurb": "Ranks high on positive recent news (1 articles) and strong 3-month momentum (-8.1%)."
     },
     {
       "ticker": "RAYA.CA",
@@ -248,32 +270,13 @@
       "momentum_3m": -15.950070586448861,
       "volatility": 45.21446598115015,
       "avg_volume": 4706626.966666667,
-      "trailing_pe": 3.6491227,
+      "trailing_pe": 3.7142856,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 49.2,
-      "blurb": "Ranks high on solid recent momentum (+11.0%) and attractive valuation (P/E 3.6)."
-    },
-    {
-      "ticker": "TMGH.CA",
-      "name": "Talaat Moustafa Group",
-      "sector": "Real Estate",
-      "price": 79.23999786376953,
-      "momentum_1m": -1.1353757264939701,
-      "momentum_3m": -17.629937237521453,
-      "volatility": 25.901248297270346,
-      "avg_volume": 2938511.2,
-      "trailing_pe": 7.6416335,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Talaat Moustafa Group stock: 9M revenue rises 24% to EGP 47.6bn - ad-hoc-news.de"
-      ],
-      "score": 47.4,
-      "blurb": "Ranks high on low price volatility and positive recent news (1 articles)."
+      "score": 50.3,
+      "blurb": "Ranks high on solid recent momentum (+11.0%) and attractive valuation (P/E 3.7)."
     },
     {
       "ticker": "EGAL.CA",
@@ -284,32 +287,13 @@
       "momentum_3m": -16.196974671474994,
       "volatility": 34.58491501242157,
       "avg_volume": 295126.1,
-      "trailing_pe": 2.7443411,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Misr Life\u2019s long-awaited EGX offering is set for December - EnterpriseAM"
-      ],
-      "score": 45.2,
-      "blurb": "Ranks high on attractive valuation (P/E 2.7) and low price volatility."
-    },
-    {
-      "ticker": "PHDC.CA",
-      "name": "Palm Hills Developments",
-      "sector": "Real Estate",
-      "price": 11.34000015258789,
-      "momentum_1m": -0.08810774049102799,
-      "momentum_3m": -23.687749565375437,
-      "volatility": 35.32374144539295,
-      "avg_volume": 9894935.8,
-      "trailing_pe": 3.3475177,
+      "trailing_pe": 2.809433,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 43.8,
-      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
+      "score": 46.1,
+      "blurb": "Ranks high on attractive valuation (P/E 2.8) and low price volatility."
     },
     {
       "ticker": "ISPH.CA",
@@ -325,31 +309,25 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 43.5,
+      "score": 44.9,
       "blurb": "Ranks high on attractive valuation (P/E 3.5) and strong trading liquidity."
     },
     {
-      "ticker": "EFID.CA",
-      "name": "Edita Food Industries",
-      "sector": "Consumer Goods",
-      "price": 21.299999237060547,
-      "momentum_1m": 21.714281354631694,
-      "momentum_3m": -31.861807162173385,
-      "volatility": 61.11613972701505,
-      "avg_volume": 1906631.0666666667,
-      "trailing_pe": 17.763636,
-      "dividend_yield": 1.9538669000000002,
-      "sentiment_score": 100.0,
-      "article_count": 6,
-      "top_headlines": [
-        "Edita Food Industries Company (S.A.E) (CASE:EFID) Stock Price - Simply Wall St",
-        "Edita Food Industries Company (S.A.E) (CASE:EFID) - Stock Analysis - Simply Wall St",
-        "Juhayna Food IndustriesE (CASE:JUFO) - Stock Analysis - Simply Wall St",
-        "Edita Food Industries Company (S.A.E) (CASE:EFID) Stock Forecast & Analyst Predictions - Simply Wall St",
-        "Edita\u2019s Q3 profit jumps 41.5% on record sales - Dailynewsegypt"
-      ],
-      "score": 42.7,
-      "blurb": "Ranks high on solid recent momentum (+21.7%) and positive recent news (6 articles)."
+      "ticker": "PHDC.CA",
+      "name": "Palm Hills Developments",
+      "sector": "Real Estate",
+      "price": 11.34000015258789,
+      "momentum_1m": -0.08810774049102799,
+      "momentum_3m": -23.687749565375437,
+      "volatility": 35.32374144539295,
+      "avg_volume": 9894935.8,
+      "trailing_pe": 3.3475177,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 44.1,
+      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
     },
     {
       "ticker": "SKPC.CA",
@@ -365,25 +343,48 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 42.2,
+      "score": 43.3,
       "blurb": "Ranks high on a high dividend yield (1.9%) and low price volatility."
     },
     {
-      "ticker": "SWDY.CA",
-      "name": "Elsewedy Electric",
-      "sector": "Industrials",
-      "price": 115.93000030517578,
-      "momentum_1m": 2.5929206240493663,
-      "momentum_3m": -8.086892230520348,
-      "volatility": 48.265357206354864,
-      "avg_volume": 425044.0,
-      "trailing_pe": 5.7045455,
+      "ticker": "EFID.CA",
+      "name": "Edita Food Industries",
+      "sector": "Consumer Goods",
+      "price": 21.299999237060547,
+      "momentum_1m": 21.714281354631694,
+      "momentum_3m": -31.861807162173385,
+      "volatility": 61.11613972701505,
+      "avg_volume": 1906631.0666666667,
+      "trailing_pe": 17.763636,
+      "dividend_yield": 1.9538669000000002,
+      "sentiment_score": 100.0,
+      "article_count": 5,
+      "top_headlines": [
+        "Edita Food Industries Company (S.A.E) (CASE:EFID) Stock Price - Simply Wall St",
+        "Edita Food Industries Company (S.A.E) (CASE:EFID) - Stock Analysis - Simply Wall St",
+        "Edita Food Industries Company (S.A.E) (CASE:EFID) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "Edita\u2019s Q3 profit jumps 41.5% on record sales - Dailynewsegypt",
+        "Egyptian tycoon Hani Berzi's Edita posts 65% jump in nine-month profit - Billionaires.Africa"
+      ],
+      "score": 42.7,
+      "blurb": "Ranks high on solid recent momentum (+21.7%) and positive recent news (5 articles)."
+    },
+    {
+      "ticker": "TMGH.CA",
+      "name": "Talaat Moustafa Group",
+      "sector": "Real Estate",
+      "price": 79.23999786376953,
+      "momentum_1m": -1.1353757264939701,
+      "momentum_3m": -17.629937237521453,
+      "volatility": 25.901248297270346,
+      "avg_volume": 2938511.2,
+      "trailing_pe": 7.8167114,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 42.1,
-      "blurb": "Ranks high on strong 3-month momentum (-8.1%) and solid recent momentum (+2.6%)."
+      "score": 41.1,
+      "blurb": "Ranks high on low price volatility and strong trading liquidity."
     },
     {
       "ticker": "MFPC.CA",
@@ -399,8 +400,28 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 37.3,
-      "blurb": "No single standout factor; ranks mid-pack across the board."
+      "score": 38.5,
+      "blurb": "Ranks high on strong 3-month momentum (-10.0%) and low price volatility."
+    },
+    {
+      "ticker": "JUFO.CA",
+      "name": "Juhayna Food Industries",
+      "sector": "Consumer Goods",
+      "price": 21.719999313354492,
+      "momentum_1m": -5.565220376719604,
+      "momentum_3m": -20.700986501068787,
+      "volatility": 49.057834000991,
+      "avg_volume": 1044428.9333333333,
+      "trailing_pe": 10.337016,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 2,
+      "top_headlines": [
+        "Juhayna Food IndustriesE (CASE:JUFO) - Stock Analysis - Simply Wall St",
+        "Juhayna stock: Nine-month net profit jumps 60.1% in 2026 - ad-hoc-news.de"
+      ],
+      "score": 31.1,
+      "blurb": "Ranks high on positive recent news (2 articles)."
     },
     {
       "ticker": "ORHD.CA",
@@ -418,7 +439,7 @@
       "top_headlines": [
         "Egypt Stocks: Research Stocks from Egypt Stock Market - GuruFocus"
       ],
-      "score": 29.6,
+      "score": 30.1,
       "blurb": "Ranks high on strong trading liquidity and solid recent momentum (+9.4%)."
     },
     {
@@ -447,12 +468,12 @@
       "momentum_3m": -25.07936386835008,
       "volatility": 53.58443954168721,
       "avg_volume": 1235993.0666666667,
-      "trailing_pe": 13.105421,
+      "trailing_pe": 13.224924,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 20.6,
+      "score": 20.9,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     }
   ]
