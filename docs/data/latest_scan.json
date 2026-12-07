@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:56:18.259178+00:00",
+  "generated_at": "2026-12-07T06:33:05.143380+00:00",
   "results": [
     {
       "ticker": "ETEL.CA",
@@ -13,15 +13,15 @@
       "trailing_pe": 2.0191004,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 6,
+      "article_count": 5,
       "top_headlines": [
         "Telecom Egypt Expands Subsea Network With New 200-Kilometer Cable - Forbes Middle East",
         "Tejas Networks deploys 400 Gbps optical solution on Telecom Egypt network - scanx.trade",
-        "Tejas Nets Live 400Gbps Deployment with Telecom Egypt - Briefs Finance",
         "Tejas Rolls Out High-capacity Optical Gear on Telecom Egypt's Live Network - Briefs Finance",
-        "Tejas' TJ1600 Goes Live on Telecom Egypt After 400G Validation - Briefs Finance"
+        "Tejas' TJ1600 Goes Live on Telecom Egypt After 400G Validation - Briefs Finance",
+        "EEP Stock Price and Chart \u2014 EGX:EEP - TradingView"
       ],
-      "score": 73.9,
+      "score": 73.5,
       "blurb": "Ranks high on strong 3-month momentum (+10.6%) and attractive valuation (P/E 2.0)."
     },
     {
@@ -33,7 +33,7 @@
       "momentum_3m": -11.267605633802813,
       "volatility": 21.52830421803725,
       "avg_volume": 3470307.533333333,
-      "trailing_pe": 4.117647,
+      "trailing_pe": 4.1010103,
       "dividend_yield": 7.444168600000001,
       "sentiment_score": 100.0,
       "article_count": 3,
@@ -42,7 +42,7 @@
         "EEP Stock Price and Chart \u2014 EGX:EEP - TradingView",
         "Gulf Markets Rise As Saudi Stocks Gain, Egypt Advances - Forbes Middle East"
       ],
-      "score": 70.7,
+      "score": 71.6,
       "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
     },
     {
@@ -59,7 +59,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 68.9,
+      "score": 69.0,
       "blurb": "Ranks high on a high dividend yield (13.4%) and strong 3-month momentum (-6.6%)."
     },
     {
@@ -71,12 +71,12 @@
       "momentum_3m": 1.1363679876669641,
       "volatility": 29.23104079601395,
       "avg_volume": 4371562.566666666,
-      "trailing_pe": 8.320463,
+      "trailing_pe": 8.288462,
       "dividend_yield": 1.31008485,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 67.7,
+      "score": 67.3,
       "blurb": "Ranks high on solid recent momentum (+13.6%) and strong 3-month momentum (+1.1%)."
     },
     {
@@ -88,34 +88,15 @@
       "momentum_3m": -7.999999706561745,
       "volatility": 24.9765540981739,
       "avg_volume": 415364.13333333336,
-      "trailing_pe": 3.9609377,
+      "trailing_pe": 3.9000003,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 1,
       "top_headlines": [
         "Credit Agricole Egypt\u2019s Q1 consolidated profit jumps 148.9% YoY - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 65.5,
+      "score": 64.8,
       "blurb": "Ranks high on low price volatility and positive recent news (1 articles)."
-    },
-    {
-      "ticker": "RAYA.CA",
-      "name": "Raya Holding",
-      "sector": "Technology",
-      "price": 6.599999904632568,
-      "momentum_1m": 21.100919919527385,
-      "momentum_3m": -12.000001271565752,
-      "volatility": 46.01762377813785,
-      "avg_volume": 5897386.266666667,
-      "trailing_pe": 3.6491227,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Raya Holding's unit gets preliminary nod for $145M GPX Egypt acquisition - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
-      ],
-      "score": 64.7,
-      "blurb": "Ranks high on solid recent momentum (+21.1%) and positive recent news (1 articles)."
     },
     {
       "ticker": "CCAP.CA",
@@ -126,13 +107,33 @@
       "momentum_3m": -6.291392662928708,
       "volatility": 37.984010590906266,
       "avg_volume": 58934268.96666667,
-      "trailing_pe": 2.682927,
+      "trailing_pe": 2.7160494,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 64.5,
+      "score": 63.4,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
+    },
+    {
+      "ticker": "TMGH.CA",
+      "name": "Talaat Moustafa Group",
+      "sector": "Real Estate",
+      "price": 87.5,
+      "momentum_1m": 7.918103137593135,
+      "momentum_3m": -12.5,
+      "volatility": 27.727936377104008,
+      "avg_volume": 3248960.566666667,
+      "trailing_pe": 7.6215506,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 2,
+      "top_headlines": [
+        "Egyptian billionaire Hisham Talaat Moustafa's real estate company aims to triple revenue by 2031 - Billionaires.Africa",
+        "Talaat Moustafa Group stock: TMG signs Cairo hotel partnership - AD HOC NEWS"
+      ],
+      "score": 60.4,
+      "blurb": "Ranks high on low price volatility and positive recent news (2 articles)."
     },
     {
       "ticker": "FWRY.CA",
@@ -148,28 +149,8 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 60.5,
-      "blurb": "Ranks high on low price volatility and strong 3-month momentum (-8.0%)."
-    },
-    {
-      "ticker": "TMGH.CA",
-      "name": "Talaat Moustafa Group",
-      "sector": "Real Estate",
-      "price": 87.5,
-      "momentum_1m": 7.918103137593135,
-      "momentum_3m": -12.5,
-      "volatility": 27.727936377104008,
-      "avg_volume": 3248960.566666667,
-      "trailing_pe": 7.6416335,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 2,
-      "top_headlines": [
-        "Billionaire Hisham Talaat Moustafa's TMG plans to triple revenue - Billionaires.Africa",
-        "Talaat Moustafa Group stock: TMG signs Cairo hotel partnership - AD HOC NEWS"
-      ],
       "score": 60.1,
-      "blurb": "Ranks high on low price volatility and positive recent news (2 articles)."
+      "blurb": "Ranks high on low price volatility and strong 3-month momentum (-8.0%)."
     },
     {
       "ticker": "AMOC.CA",
@@ -185,29 +166,25 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 57.9,
+      "score": 58.3,
       "blurb": "Ranks high on a high dividend yield (8.8%) and strong trading liquidity."
     },
     {
-      "ticker": "ACGC.CA",
-      "name": "Arabian Cement",
-      "sector": "Materials",
-      "price": 13.539999961853027,
-      "momentum_1m": 4.555985801372531,
-      "momentum_3m": -9.913504973985887,
-      "volatility": 44.83303641443222,
-      "avg_volume": 589937.8,
-      "trailing_pe": 4.260564,
+      "ticker": "RAYA.CA",
+      "name": "Raya Holding",
+      "sector": "Technology",
+      "price": 6.599999904632568,
+      "momentum_1m": 21.100919919527385,
+      "momentum_3m": -12.000001271565752,
+      "volatility": 46.01762377813785,
+      "avg_volume": 5897386.266666667,
+      "trailing_pe": 3.6491227,
       "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 3,
-      "top_headlines": [
-        "Arabian Cement posts 182% YoY growth in H1 consolidated profits - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Arabian Cement pens \u20ac25M financing agreement with EBRD - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Arabian Cement stock: Nine-month net profit rises 20.2% - AD HOC NEWS"
-      ],
-      "score": 55.3,
-      "blurb": "Ranks high on positive recent news (3 articles) and strong 3-month momentum (-9.9%)."
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 57.2,
+      "blurb": "Ranks high on solid recent momentum (+21.1%) and attractive valuation (P/E 3.6)."
     },
     {
       "ticker": "HELI.CA",
@@ -221,14 +198,30 @@
       "trailing_pe": 3.7318842,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 3,
+      "article_count": 2,
       "top_headlines": [
-        "Heliopolis Housing seeks to sell Heliopark land to local investor - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Heliopolis Housing and Development sees 54.21% YoY lower profits in H1 2025 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Heliopolis Housing stock secures EGP 70.8 million in park leases - AD HOC NEWS",
         "Heliopolis Housing sees 67.2% YoY lower profits in 2024 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 52.7,
-      "blurb": "Ranks high on positive recent news (3 articles) and strong trading liquidity."
+      "score": 52.5,
+      "blurb": "Ranks high on positive recent news (2 articles) and strong trading liquidity."
+    },
+    {
+      "ticker": "EFIH.CA",
+      "name": "e-Finance Investment Group",
+      "sector": "Fintech",
+      "price": 24.0,
+      "momentum_1m": 1.2658195249076298,
+      "momentum_3m": 1.4799170702543885,
+      "volatility": 39.88731956843709,
+      "avg_volume": 2461381.466666667,
+      "trailing_pe": 32.66234,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 49.1,
+      "blurb": "Ranks high on strong 3-month momentum (+1.5%)."
     },
     {
       "ticker": "ADIB.CA",
@@ -246,25 +239,8 @@
       "top_headlines": [
         "Abu Dhabi Islamic Bank - Egypt -E (CASE:ADIB) - Stock Analysis - Simply Wall St"
       ],
-      "score": 50.1,
+      "score": 48.4,
       "blurb": "Ranks high on low price volatility and strong 3-month momentum (-9.7%)."
-    },
-    {
-      "ticker": "EFIH.CA",
-      "name": "e-Finance Investment Group",
-      "sector": "Fintech",
-      "price": 24.0,
-      "momentum_1m": 1.2658195249076298,
-      "momentum_3m": 1.4799170702543885,
-      "volatility": 39.88731956843709,
-      "avg_volume": 2461381.466666667,
-      "trailing_pe": 33.533333,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 49.5,
-      "blurb": "Ranks high on strong 3-month momentum (+1.5%) and low price volatility."
     },
     {
       "ticker": "SWDY.CA",
@@ -278,12 +254,13 @@
       "trailing_pe": 5.7045455,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 1,
+      "article_count": 2,
       "top_headlines": [
+        "Elsewedy Electric stock: Egypt unit wins EGP 550 million deal - AD HOC NEWS",
         "Elsewedy Electric stock: Qatar JV wins QAR500 million deal - ad-hoc-news.de"
       ],
-      "score": 45.9,
-      "blurb": "Ranks high on positive recent news (1 articles) and solid recent momentum (+3.5%)."
+      "score": 46.9,
+      "blurb": "Ranks high on positive recent news (2 articles) and solid recent momentum (+3.5%)."
     },
     {
       "ticker": "EGAL.CA",
@@ -294,14 +271,14 @@
       "momentum_3m": -15.966294977328898,
       "volatility": 34.655505536413294,
       "avg_volume": 230536.13333333333,
-      "trailing_pe": 2.7443411,
+      "trailing_pe": 2.697644,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 1,
       "top_headlines": [
-        "Egypt Aluminum (CASE:EGAL) - Stock Analysis - Simply Wall St"
+        "EEP Stock Price and Chart \u2014 EGX:EEP - TradingView"
       ],
-      "score": 44.9,
+      "score": 45.7,
       "blurb": "Ranks high on attractive valuation (P/E 2.7) and low price volatility."
     },
     {
@@ -318,7 +295,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 44.1,
+      "score": 43.9,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
     },
     {
@@ -339,7 +316,7 @@
         "Egypt studies merger of state-owned Mopco, Abu Qir Fertilizers to create larger entity - Markets & Companies - Business - Ahram Online",
         "Abu Qir Fertilizers and MOPCO: Egypt eyes 2-firm deal - DNE Africa"
       ],
-      "score": 40.5,
+      "score": 40.4,
       "blurb": "Ranks high on a high dividend yield (10.2%)."
     },
     {
@@ -362,6 +339,25 @@
       "blurb": "Ranks high on attractive valuation (P/E 3.1) and strong trading liquidity."
     },
     {
+      "ticker": "EFID.CA",
+      "name": "Edita Food Industries",
+      "sector": "Consumer Goods",
+      "price": 21.0,
+      "momentum_1m": 8.247424808923487,
+      "momentum_3m": -31.147540983606557,
+      "volatility": 61.299002016588446,
+      "avg_volume": 2204739.3,
+      "trailing_pe": 17.763636,
+      "dividend_yield": 1.9538669000000002,
+      "sentiment_score": 100.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Edita Food Industries stock: Morocco stake rises to 99.02% - AD HOC NEWS"
+      ],
+      "score": 40.3,
+      "blurb": "Ranks high on solid recent momentum (+8.2%) and positive recent news (1 articles)."
+    },
+    {
       "ticker": "SKPC.CA",
       "name": "Sidi Kerir Petrochemicals",
       "sector": "Chemicals",
@@ -370,13 +366,32 @@
       "momentum_3m": -21.05825130680402,
       "volatility": 35.11614682363508,
       "avg_volume": 2528701.1333333333,
-      "trailing_pe": 35.44156,
+      "trailing_pe": 34.987183,
       "dividend_yield": 1.8587360000000002,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 39.7,
+      "score": 39.6,
       "blurb": "Ranks high on a high dividend yield (1.9%) and low price volatility."
+    },
+    {
+      "ticker": "ORHD.CA",
+      "name": "Orascom Development Egypt",
+      "sector": "Real Estate",
+      "price": 11.0600004196167,
+      "momentum_1m": 9.504950513747158,
+      "momentum_3m": -74.27906879158908,
+      "volatility": 105.94491882088121,
+      "avg_volume": 9782602.566666666,
+      "trailing_pe": 17.649351,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Orascom Development Egypt approves $4M investment in new hotel company - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+      ],
+      "score": 38.5,
+      "blurb": "Ranks high on solid recent momentum (+9.5%) and strong trading liquidity."
     },
     {
       "ticker": "MFPC.CA",
@@ -392,42 +407,8 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 36.9,
-      "blurb": "Ranks high on strong trading liquidity."
-    },
-    {
-      "ticker": "EFID.CA",
-      "name": "Edita Food Industries",
-      "sector": "Consumer Goods",
-      "price": 21.0,
-      "momentum_1m": 8.247424808923487,
-      "momentum_3m": -31.147540983606557,
-      "volatility": 61.299002016588446,
-      "avg_volume": 2204739.3,
-      "trailing_pe": 17.763636,
-      "dividend_yield": 1.9538669000000002,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 32.9,
-      "blurb": "Ranks high on solid recent momentum (+8.2%) and a high dividend yield (2.0%)."
-    },
-    {
-      "ticker": "ORHD.CA",
-      "name": "Orascom Development Egypt",
-      "sector": "Real Estate",
-      "price": 11.0600004196167,
-      "momentum_1m": 9.504950513747158,
-      "momentum_3m": -74.27906879158908,
-      "volatility": 105.94491882088121,
-      "avg_volume": 9782602.566666666,
-      "trailing_pe": 17.649351,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 30.9,
-      "blurb": "Ranks high on solid recent momentum (+9.5%) and strong trading liquidity."
+      "score": 37.0,
+      "blurb": "No single standout factor; ranks mid-pack across the board."
     },
     {
       "ticker": "OCDI.CA",
@@ -438,12 +419,12 @@
       "momentum_3m": -22.840063147208422,
       "volatility": 53.579068192657296,
       "avg_volume": 1249490.4,
-      "trailing_pe": 13.105421,
+      "trailing_pe": 12.834807,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 29.3,
+      "score": 29.1,
       "blurb": "Ranks high on solid recent momentum (+5.6%)."
     },
     {
@@ -460,7 +441,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 26.7,
+      "score": 26.8,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     },
     {
