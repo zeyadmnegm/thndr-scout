@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:45:16.284232+00:00",
+  "generated_at": "2026-12-09T03:18:45.187438+00:00",
   "results": [
     {
       "ticker": "ETEL.CA",
@@ -23,6 +23,25 @@
       ],
       "score": 73.9,
       "blurb": "Ranks high on strong 3-month momentum (+10.5%) and attractive valuation (P/E 2.0)."
+    },
+    {
+      "ticker": "CCAP.CA",
+      "name": "Citadel Capital",
+      "sector": "Financial Services",
+      "price": 5.699999809265137,
+      "momentum_1m": -1.7241444513996895,
+      "momentum_3m": -7.61750828552854,
+      "volatility": 37.717513743806805,
+      "avg_volume": 55881016.5,
+      "trailing_pe": 2.682927,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Market Report: Egypt Bourse gains on minister's vows - mof.gov.eg"
+      ],
+      "score": 71.9,
+      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
     },
     {
       "ticker": "EAST.CA",
@@ -78,43 +97,6 @@
       "blurb": "Ranks high on low price volatility and positive recent news (1 articles)."
     },
     {
-      "ticker": "CCAP.CA",
-      "name": "Citadel Capital",
-      "sector": "Financial Services",
-      "price": 5.699999809265137,
-      "momentum_1m": -1.7241444513996895,
-      "momentum_3m": -7.61750828552854,
-      "volatility": 37.717513743806805,
-      "avg_volume": 55881016.5,
-      "trailing_pe": 2.682927,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
-      "score": 64.1,
-      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
-    },
-    {
-      "ticker": "TMGH.CA",
-      "name": "Talaat Moustafa Group",
-      "sector": "Real Estate",
-      "price": 89.88999938964844,
-      "momentum_1m": 8.366489085872498,
-      "momentum_3m": -8.294223150223967,
-      "volatility": 27.743552723619796,
-      "avg_volume": 3231647.5,
-      "trailing_pe": 7.6416335,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 2,
-      "top_headlines": [
-        "Egyptian billionaire Hisham Talaat Moustafa's real estate company aims to triple revenue by 2031 - Billionaires.Africa",
-        "Talaat Moustafa Group stock: TMG signs Cairo hotel partnership - AD HOC NEWS"
-      ],
-      "score": 63.9,
-      "blurb": "Ranks high on solid recent momentum (+8.4%) and low price volatility."
-    },
-    {
       "ticker": "FWRY.CA",
       "name": "Fawry for Banking Technology",
       "sector": "Fintech",
@@ -166,6 +148,25 @@
       "top_headlines": [],
       "score": 56.5,
       "blurb": "Ranks high on solid recent momentum (+15.3%) and attractive valuation (P/E 3.6)."
+    },
+    {
+      "ticker": "TMGH.CA",
+      "name": "Talaat Moustafa Group",
+      "sector": "Real Estate",
+      "price": 89.88999938964844,
+      "momentum_1m": 8.366489085872498,
+      "momentum_3m": -8.294223150223967,
+      "volatility": 27.743552723619796,
+      "avg_volume": 3231647.5,
+      "trailing_pe": 7.6416335,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Egyptian billionaire Hisham Talaat Moustafa's real estate company aims to triple revenue by 2031 - Billionaires.Africa"
+      ],
+      "score": 56.1,
+      "blurb": "Ranks high on solid recent momentum (+8.4%) and low price volatility."
     },
     {
       "ticker": "AMOC.CA",
@@ -288,10 +289,8 @@
       "trailing_pe": 3.1354167,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Ibnsina Pharma partners with Stryve to offer credit, cashback services for pharmacies - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
-      ],
+      "article_count": 0,
+      "top_headlines": [],
       "score": 45.5,
       "blurb": "Ranks high on attractive valuation (P/E 3.1) and strong trading liquidity."
     },
@@ -400,10 +399,11 @@
       "trailing_pe": 5.040622,
       "dividend_yield": 10.1608805,
       "sentiment_score": 0.0,
-      "article_count": 2,
+      "article_count": 3,
       "top_headlines": [
         "EFG Hermes sets Abu Qir Fertilizers\u2019 target price at EGP 52.2/share - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Egypt studies merger of state-owned Mopco, Abu Qir Fertilizers to create larger entity - Markets & Companies - Business - Ahram Online"
+        "Egypt studies merger of state-owned Mopco, Abu Qir Fertilizers to create larger entity - Markets & Companies - Business - Ahram Online",
+        "Egypt Explores Consolidation of Fertilizer Giants MOPCO, Abu Qir - Egypt Oil & Gas"
       ],
       "score": 38.9,
       "blurb": "Ranks high on a high dividend yield (10.2%)."
