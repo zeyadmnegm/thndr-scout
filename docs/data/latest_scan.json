@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:29:54.777176+00:00",
+  "generated_at": "2026-12-17T21:50:25.462246+00:00",
   "results": [
     {
       "ticker": "EAST.CA",
@@ -10,7 +10,7 @@
       "momentum_3m": 4.403497274373835,
       "volatility": 29.817242519189264,
       "avg_volume": 7592155.333333333,
-      "trailing_pe": 7.1710525,
+      "trailing_pe": 7.29097,
       "dividend_yield": 13.418078,
       "sentiment_score": 0.0,
       "article_count": 0,
@@ -32,9 +32,9 @@
       "sentiment_score": 100.0,
       "article_count": 4,
       "top_headlines": [
-        "Telecom Egypt reports 9.09% YoY surge in 2022 consolidated profits - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Egypt revives plans to sell 10% in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Telecom Egypt secures tier III design certification for regional data hub 2 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Earnings call transcript: Telecom Egypt posts strong Q3 2026 growth By Investing.com - Investing.com UK",
-        "Telecom Egypt completes first-ever subsea cable landing in Sharm El Sheikh - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Tejas Networks deploys 400 Gbps optical solution on Telecom Egypt network - scanx.trade"
       ],
       "score": 72.9,
@@ -164,7 +164,7 @@
       "momentum_3m": -21.459851250472394,
       "volatility": 33.17749966593594,
       "avg_volume": 10383858.3,
-      "trailing_pe": 3.3239436,
+      "trailing_pe": 3.2551723,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
@@ -275,7 +275,7 @@
       "momentum_3m": -17.925926491066257,
       "volatility": 32.97645079907305,
       "avg_volume": 1201333.6,
-      "trailing_pe": 4.105092,
+      "trailing_pe": 3.9968355,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 3,
@@ -285,7 +285,7 @@
         "ADIB-Egypt pumps EGP 400M into lenders before Basel III rules - Dealroom"
       ],
       "score": 49.7,
-      "blurb": "Ranks high on low price volatility and attractive valuation (P/E 4.1)."
+      "blurb": "Ranks high on low price volatility and attractive valuation (P/E 4.0)."
     },
     {
       "ticker": "SKPC.CA",
@@ -296,11 +296,13 @@
       "momentum_3m": -22.162164224160684,
       "volatility": 34.618439743964835,
       "avg_volume": 2321095.3,
-      "trailing_pe": 35.44156,
+      "trailing_pe": 34.987183,
       "dividend_yield": 1.8587360000000002,
       "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
+      "article_count": 1,
+      "top_headlines": [
+        "Sidi Kerir Petrochemicals (CASE:SKPC) - Stock Analysis - Simply Wall St"
+      ],
       "score": 47.0,
       "blurb": "Ranks high on a high dividend yield (1.9%) and solid recent momentum (-2.2%)."
     },
@@ -316,9 +318,10 @@
       "trailing_pe": 2.7443411,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 1,
+      "article_count": 2,
       "top_headlines": [
-        "Egypt Aluminum stock plans 300,000 tonnes of new capacity - ad-hoc-news.de"
+        "Egypt Aluminum stock plans 300,000 tonnes of new capacity - ad-hoc-news.de",
+        "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
       ],
       "score": 41.6,
       "blurb": "Ranks high on attractive valuation (P/E 2.7) and low price volatility."
@@ -349,17 +352,16 @@
       "momentum_3m": -30.23529613719267,
       "volatility": 40.54119140512953,
       "avg_volume": 8380369.133333334,
-      "trailing_pe": 3.9163496,
+      "trailing_pe": 3.772894,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 3,
+      "article_count": 2,
       "top_headlines": [
         "Heliopolis Housing plans EGP 2B residential complex in New Heliopolis - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Heliopolis Housing stock secures EGP 70.8 million Merryland leases - AD HOC NEWS",
         "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
       ],
       "score": 39.7,
-      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.9)."
+      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.8)."
     },
     {
       "ticker": "ISPH.CA",
@@ -370,13 +372,16 @@
       "momentum_3m": -24.301211310152095,
       "volatility": 46.329204209706745,
       "avg_volume": 4929048.266666667,
-      "trailing_pe": 3.1354167,
+      "trailing_pe": 3.2021277,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 0,
-      "top_headlines": [],
+      "article_count": 2,
+      "top_headlines": [
+        "Ibnsina Pharma tops Egypt\u2019s drug distributors in H1 with market share of 24% - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Ibnsina Pharma, Boehringer Ingelheim pen distribution agreement in Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+      ],
       "score": 39.5,
-      "blurb": "Ranks high on attractive valuation (P/E 3.1) and strong trading liquidity."
+      "blurb": "Ranks high on attractive valuation (P/E 3.2) and strong trading liquidity."
     },
     {
       "ticker": "EFID.CA",
@@ -395,7 +400,7 @@
         "Edita Food Industries stock raises Morocco stake to 99.02% - ad-hoc-news.de",
         "Egyptian snack tycoon Hani Berzi's Edita buys out Moroccan partner to own 99% - Billionaires.Africa"
       ],
-      "score": 35.3,
+      "score": 35.9,
       "blurb": "Ranks high on solid recent momentum (+2.5%) and a high dividend yield (2.0%)."
     },
     {
@@ -431,7 +436,7 @@
       "top_headlines": [
         "Juhayna stock: EGP 1.73 billion Enmaa farm expansion under way - AD HOC NEWS"
       ],
-      "score": 30.0,
+      "score": 30.6,
       "blurb": "Ranks high on positive recent news (1 articles)."
     },
     {
@@ -443,14 +448,14 @@
       "momentum_3m": -77.22567439493129,
       "volatility": 105.43506106177256,
       "avg_volume": 9121865.8,
-      "trailing_pe": 9.308219,
+      "trailing_pe": 17.649351,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 1,
       "top_headlines": [
         "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
       ],
-      "score": 29.9,
+      "score": 28.0,
       "blurb": "Ranks high on strong trading liquidity."
     },
     {
@@ -467,7 +472,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 23.4,
+      "score": 24.1,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     }
   ]
