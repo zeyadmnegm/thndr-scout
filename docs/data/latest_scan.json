@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:36:38.806018+00:00",
+  "generated_at": "2026-12-19T20:55:41.542014+00:00",
   "results": [
     {
       "ticker": "ETEL.CA",
@@ -195,7 +195,7 @@
         "Edita Food Industries stock raises Morocco stake to 99.02% - ad-hoc-news.de",
         "Egyptian snack tycoon Hani Berzi's Edita buys out Moroccan partner to own 99% - Billionaires.Africa"
       ],
-      "score": 55.5,
+      "score": 54.9,
       "blurb": "Ranks high on strong 3-month momentum (+2.9%) and solid recent momentum (+2.9%)."
     },
     {
@@ -227,7 +227,7 @@
       "momentum_3m": -12.405301764593723,
       "volatility": 33.43063367453817,
       "avg_volume": 1148804.0,
-      "trailing_pe": 3.9968355,
+      "trailing_pe": 4.105092,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 5,
@@ -238,7 +238,7 @@
         "ADIB stock: EGP 400 million capital increase approved - AD HOC NEWS",
         "ADIB-Egypt pumps EGP 400M into lenders before Basel III rules - Dealroom"
       ],
-      "score": 53.3,
+      "score": 52.7,
       "blurb": "Ranks high on solid recent momentum (+0.1%) and low price volatility."
     },
     {
@@ -273,14 +273,15 @@
       "trailing_pe": 2.7443411,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 3,
+      "article_count": 4,
       "top_headlines": [
         "Egyptalum to pay EGP 6.5/share dividend in November - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Egypt Aluminum stock plans 300,000 tonnes of new capacity - ad-hoc-news.de",
-        "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
+        "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English",
+        "Govt's Recently Launched IPO Program - mof.gov.eg"
       ],
       "score": 48.0,
-      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (3 articles)."
+      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (4 articles)."
     },
     {
       "ticker": "AMOC.CA",
@@ -329,19 +330,18 @@
       "momentum_3m": -27.710845034706278,
       "volatility": 40.41388353530927,
       "avg_volume": 7895950.266666667,
-      "trailing_pe": 4.0711465,
+      "trailing_pe": 4.0234375,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 5,
+      "article_count": 4,
       "top_headlines": [
         "Heliopolis Housing in talks to take part in 600-feddan residential project - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Heliopolis Housing denies receiving $400M acquisition offer from Saudi firm - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Heliopolis Housing approves capital increase through bonus shares - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Heliopolis Housing's profits skyrocket 22,512% in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Heliopolis Housing plans EGP 2B residential complex in New Heliopolis - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+        "Heliopolis Housing's profits skyrocket 22,512% in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 46.2,
-      "blurb": "Ranks high on strong trading liquidity and positive recent news (5 articles)."
+      "score": 46.8,
+      "blurb": "Ranks high on strong trading liquidity and positive recent news (4 articles)."
     },
     {
       "ticker": "SKPC.CA",
@@ -386,7 +386,7 @@
       "momentum_3m": -23.13332131999428,
       "volatility": 46.18398837472307,
       "avg_volume": 4380385.666666667,
-      "trailing_pe": 3.2021277,
+      "trailing_pe": 3.1354167,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 3,
@@ -396,7 +396,7 @@
         "Ibnsina Pharma, Boehringer Ingelheim pen distribution agreement in Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
       "score": 42.7,
-      "blurb": "Ranks high on attractive valuation (P/E 3.2) and strong trading liquidity."
+      "blurb": "Ranks high on attractive valuation (P/E 3.1) and strong trading liquidity."
     },
     {
       "ticker": "SWDY.CA",
@@ -424,7 +424,7 @@
       "momentum_3m": -76.47058823529412,
       "volatility": 105.03539518497098,
       "avg_volume": 8469640.566666666,
-      "trailing_pe": 17.649351,
+      "trailing_pe": 9.308219,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 2,
@@ -432,7 +432,7 @@
         "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English",
         "Orascom Development Egypt approves $4M investment in new hotel company - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 34.8,
+      "score": 36.6,
       "blurb": "Ranks high on strong trading liquidity and positive recent news (2 articles)."
     },
     {
@@ -486,7 +486,7 @@
         "Juhayna discloses dividends payment date for 2022 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Juhayna stock: EGP 1.73 billion Enmaa farm expansion under way - AD HOC NEWS"
       ],
-      "score": 29.4,
+      "score": 28.8,
       "blurb": "Ranks high on positive recent news (2 articles)."
     },
     {
@@ -503,7 +503,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 24.9,
+      "score": 24.3,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     }
   ]
