@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-20T16:55:12.356687+00:00",
+  "generated_at": "2026-12-20T21:09:52.827208+00:00",
   "results": [
+    {
+      "ticker": "COMI.CA",
+      "name": "Commercial International Bank",
+      "sector": "Banks",
+      "price": 126.47000122070312,
+      "momentum_1m": -0.8078421798406898,
+      "momentum_3m": -5.400554333797336,
+      "volatility": 20.99567797084137,
+      "avg_volume": 2585245.466666667,
+      "trailing_pe": 4.117647,
+      "dividend_yield": 7.444168600000001,
+      "sentiment_score": 100.0,
+      "article_count": 5,
+      "top_headlines": [
+        "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
+        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English",
+        "ETFs Investing in Commercial International Bank - Egypt (CIB) S.A.E. Sponsored GDR RegS Stocks - TradingView",
+        "CIN Stock Price and Chart \u2014 DUS:CIN - TradingView",
+        "Commercial International Bank stock signs USD 43.2m Hayat deal - ad-hoc-news.de"
+      ],
+      "score": 75.8,
+      "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
+    },
     {
       "ticker": "ETEL.CA",
       "name": "Telecom Egypt",
@@ -12,16 +35,16 @@
       "avg_volume": 3100471.566666667,
       "trailing_pe": 2.0191004,
       "dividend_yield": 0.0,
-      "sentiment_score": 75.0,
-      "article_count": 11,
+      "sentiment_score": 77.77777777777779,
+      "article_count": 12,
       "top_headlines": [
+        "Zambia, Egypt Lead African Equities Rally As Selloffs Hit Nigeria, South Africa - MarketForces Africa",
         "FRA thumbs up for selling 10% stake in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Telecom Egypt reports 9.09% YoY surge in 2022 consolidated profits - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Telecom Egypt\u2019s consolidated profit declined 2.75% YoY in H1 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Telecom Egypt posts 5.59% YoY consolidated profit decrease in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Egypt revives plans to sell 10% in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+        "Telecom Egypt posts 5.59% YoY consolidated profit decrease in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 75.4,
+      "score": 74.2,
       "blurb": "Ranks high on strong 3-month momentum (+8.7%) and solid recent momentum (+4.4%)."
     },
     {
@@ -38,7 +61,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 73.5,
+      "score": 72.9,
       "blurb": "Ranks high on a high dividend yield (13.4%) and strong 3-month momentum (+3.3%)."
     },
     {
@@ -57,30 +80,8 @@
       "top_headlines": [
         "EFG Holding\u2019s H1 consolidated profit leaps 52.8% YoY - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 70.6,
-      "blurb": "Ranks high on positive recent news (1 articles) and strong 3-month momentum (-1.8%)."
-    },
-    {
-      "ticker": "COMI.CA",
-      "name": "Commercial International Bank",
-      "sector": "Banks",
-      "price": 126.47000122070312,
-      "momentum_1m": -0.8078421798406898,
-      "momentum_3m": -5.400554333797336,
-      "volatility": 20.99567797084137,
-      "avg_volume": 2585245.466666667,
-      "trailing_pe": 4.117647,
-      "dividend_yield": 7.444168600000001,
-      "sentiment_score": 0.0,
-      "article_count": 4,
-      "top_headlines": [
-        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English",
-        "ETFs Investing in Commercial International Bank - Egypt (CIB) S.A.E. Sponsored GDR RegS Stocks - TradingView",
-        "CIN Stock Price and Chart \u2014 DUS:CIN - TradingView",
-        "Commercial International Bank stock signs USD 43.2m Hayat deal - ad-hoc-news.de"
-      ],
-      "score": 68.3,
-      "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
+      "score": 70.0,
+      "blurb": "Ranks high on strong 3-month momentum (-1.8%) and positive recent news (1 articles)."
     },
     {
       "ticker": "CCAP.CA",
@@ -98,8 +99,31 @@
       "top_headlines": [
         "Market Report: Egypt Bourse gains on minister's vows - mof.gov.eg"
       ],
-      "score": 62.0,
+      "score": 61.4,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
+    },
+    {
+      "ticker": "ADIB.CA",
+      "name": "Abu Dhabi Islamic Bank Egypt",
+      "sector": "Banks",
+      "price": 46.25,
+      "momentum_1m": 0.10822345505383524,
+      "momentum_3m": -12.405301764593723,
+      "volatility": 33.480441408601955,
+      "avg_volume": 1148804.0,
+      "trailing_pe": 4.105092,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 6,
+      "top_headlines": [
+        "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
+        "UAE\u2019s ADIB buys additional stake of 2.4% in Egyptian unit - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Abu Dhabi Islamic Bank - Egypt - S.A.E (ADIB.CA) Seasonal returns chart - Yahoo Finance UK",
+        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English",
+        "ADIB stock: EGP 400 million capital increase approved - AD HOC NEWS"
+      ],
+      "score": 60.2,
+      "blurb": "Ranks high on solid recent momentum (+0.1%) and positive recent news (6 articles)."
     },
     {
       "ticker": "FWRY.CA",
@@ -119,7 +143,7 @@
         "Fawry witnesses EGP 68.33M transaction on shares under ESOP - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Fawry sees EGP 1.02B block trading on EGX - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 59.7,
+      "score": 59.1,
       "blurb": "Ranks high on solid recent momentum (+3.5%) and low price volatility."
     },
     {
@@ -139,7 +163,7 @@
         "Arabian Cement posts 310.8% YoY growth in Q1 consolidated profits - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Arabian Cement sees EGP 1.28B block-trading deal - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 59.4,
+      "score": 58.8,
       "blurb": "Ranks high on positive recent news (2 articles) and strong 3-month momentum (-4.6%)."
     },
     {
@@ -158,7 +182,7 @@
       "top_headlines": [
         "Palm Hills DevelopmentsE (CASE:PHDC) - Stock Analysis - Simply Wall St"
       ],
-      "score": 56.3,
+      "score": 55.7,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
     },
     {
@@ -177,7 +201,7 @@
       "top_headlines": [
         "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English"
       ],
-      "score": 55.5,
+      "score": 54.9,
       "blurb": "Ranks high on low price volatility and solid recent momentum (-1.1%)."
     },
     {
@@ -197,7 +221,7 @@
         "Edita Food Industries stock raises Morocco stake to 99.02% - ad-hoc-news.de",
         "Egyptian snack tycoon Hani Berzi's Edita buys out Moroccan partner to own 99% - Billionaires.Africa"
       ],
-      "score": 55.5,
+      "score": 54.9,
       "blurb": "Ranks high on strong 3-month momentum (+2.9%) and solid recent momentum (+2.9%)."
     },
     {
@@ -212,36 +236,12 @@
       "trailing_pe": 7.6416335,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 2,
+      "article_count": 1,
       "top_headlines": [
-        "Talaat Moustafa Group stock: TMG signs 10.73m Omani rial contract - AD HOC NEWS",
-        "Billionaire Hisham Talaat Moustafa's TMG plans to triple revenue - Billionaires.Africa"
+        "Talaat Moustafa Group stock: TMG signs 10.73m Omani rial contract - AD HOC NEWS"
       ],
-      "score": 54.7,
+      "score": 54.1,
       "blurb": "Ranks high on low price volatility and solid recent momentum (+1.5%)."
-    },
-    {
-      "ticker": "ADIB.CA",
-      "name": "Abu Dhabi Islamic Bank Egypt",
-      "sector": "Banks",
-      "price": 46.25,
-      "momentum_1m": 0.10822345505383524,
-      "momentum_3m": -12.405301764593723,
-      "volatility": 33.480441408601955,
-      "avg_volume": 1148804.0,
-      "trailing_pe": 4.105092,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 5,
-      "top_headlines": [
-        "UAE\u2019s ADIB buys additional stake of 2.4% in Egyptian unit - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Abu Dhabi Islamic Bank - Egypt - S.A.E (ADIB.CA) Seasonal returns chart - Yahoo Finance UK",
-        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English",
-        "ADIB stock: EGP 400 million capital increase approved - AD HOC NEWS",
-        "ADIB-Egypt pumps EGP 400M into lenders before Basel III rules - Dealroom"
-      ],
-      "score": 52.7,
-      "blurb": "Ranks high on solid recent momentum (+0.1%) and low price volatility."
     },
     {
       "ticker": "RAYA.CA",
@@ -260,7 +260,7 @@
         "Raya Holding seeks to offer stake in 3 subsidiaries on EGX: Chairman - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Raya's $145 Million Cairo Deal Puts a Price on Egypt's Scarcest Data Center Asset - Global Data Center Hub"
       ],
-      "score": 49.5,
+      "score": 48.9,
       "blurb": "Ranks high on attractive valuation (P/E 3.6) and strong trading liquidity."
     },
     {
@@ -275,14 +275,15 @@
       "trailing_pe": 2.7443411,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 3,
+      "article_count": 4,
       "top_headlines": [
+        "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
         "Egyptalum to pay EGP 6.5/share dividend in November - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English",
         "Govt's Recently Launched IPO Program - mof.gov.eg"
       ],
-      "score": 48.0,
-      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (3 articles)."
+      "score": 47.4,
+      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (4 articles)."
     },
     {
       "ticker": "ABUK.CA",
@@ -300,7 +301,7 @@
       "top_headlines": [
         "Abu Qir Fertilizers\u2019 profits surge 62% YoY in FY 2022/23 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 47.6,
+      "score": 47.0,
       "blurb": "Ranks high on a high dividend yield (10.2%) and positive recent news (1 articles)."
     },
     {
@@ -319,7 +320,7 @@
       "top_headlines": [
         "Govt's Recently Launched IPO Program - mof.gov.eg"
       ],
-      "score": 47.5,
+      "score": 46.9,
       "blurb": "Ranks high on a high dividend yield (8.8%) and attractive valuation (P/E 2.9)."
     },
     {
@@ -334,16 +335,16 @@
       "trailing_pe": 4.0711465,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 6,
+      "article_count": 5,
       "top_headlines": [
         "Heliopolis Housing in talks to take part in 600-feddan residential project - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "HHD\u2019s profits leap 522% YoY in Q1 FY2022/2023 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Heliopolis Housing denies receiving $400M acquisition offer from Saudi firm - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Heliopolis Housing approves capital increase through bonus shares - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Heliopolis Housing's profits skyrocket 22,512% in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+        "Heliopolis Housing's profits skyrocket 22,512% in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Heliopolis Housing plans EGP 2B residential complex in New Heliopolis - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 47.2,
-      "blurb": "Ranks high on strong trading liquidity and positive recent news (6 articles)."
+      "score": 46.6,
+      "blurb": "Ranks high on strong trading liquidity and positive recent news (5 articles)."
     },
     {
       "ticker": "SKPC.CA",
@@ -359,7 +360,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 45.3,
+      "score": 44.7,
       "blurb": "Ranks high on a high dividend yield (1.9%) and solid recent momentum (-1.3%)."
     },
     {
@@ -376,7 +377,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 44.3,
+      "score": 43.7,
       "blurb": "Ranks high on strong 3-month momentum (+2.6%) and low price volatility."
     },
     {
@@ -396,7 +397,7 @@
         "Ibnsina Pharma tops Egypt\u2019s drug distributors in H1 with market share of 24% - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Ibnsina Pharma, Boehringer Ingelheim pen distribution agreement in Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 43.1,
+      "score": 42.5,
       "blurb": "Ranks high on attractive valuation (P/E 3.2) and strong trading liquidity."
     },
     {
@@ -416,7 +417,7 @@
         "Electra Cuts Elsewedy Electric Stake To 16.37% In $106.1M Share Sale - Forbes Middle East",
         "Electra Investment reduces stake in Elsewedy Electric to 16.37% - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 40.9,
+      "score": 40.3,
       "blurb": "Ranks high on strong 3-month momentum (-12.9%)."
     },
     {
@@ -433,7 +434,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 32.5,
+      "score": 31.9,
       "blurb": "Ranks high on strong trading liquidity and solid recent momentum (-3.1%)."
     },
     {
@@ -450,7 +451,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 29.5,
+      "score": 28.9,
       "blurb": "Ranks high on strong trading liquidity."
     },
     {
@@ -470,7 +471,7 @@
         "Juhayna discloses dividends payment date for 2022 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Juhayna stock: EGP 1.73 billion Enmaa farm expansion under way - AD HOC NEWS"
       ],
-      "score": 29.4,
+      "score": 28.8,
       "blurb": "Ranks high on positive recent news (2 articles)."
     },
     {
@@ -489,7 +490,7 @@
       "top_headlines": [
         "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
       ],
-      "score": 26.7,
+      "score": 26.1,
       "blurb": "Ranks high on strong trading liquidity."
     },
     {
@@ -506,7 +507,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 24.9,
+      "score": 24.3,
       "blurb": "No single standout factor; ranks mid-pack across the board."
     }
   ]
