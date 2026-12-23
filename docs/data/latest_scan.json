@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:47:12.713138+00:00",
+  "generated_at": "2026-12-23T04:58:24.233929+00:00",
   "results": [
     {
       "ticker": "COMI.CA",
@@ -10,7 +10,7 @@
       "momentum_3m": -3.809887556068803,
       "volatility": 20.969841852708484,
       "avg_volume": 2571388.466666667,
-      "trailing_pe": 4.117647,
+      "trailing_pe": 4.166239,
       "dividend_yield": 7.444168600000001,
       "sentiment_score": 100.0,
       "article_count": 8,
@@ -21,7 +21,7 @@
         "Commercial International Bank Egypt (CIB) S.A.E. (CIBEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English"
       ],
-      "score": 75.7,
+      "score": 75.0,
       "blurb": "Ranks high on low price volatility and a high dividend yield (7.4%)."
     },
     {
@@ -38,7 +38,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 74.0,
+      "score": 74.2,
       "blurb": "Ranks high on a high dividend yield (13.4%) and strong 3-month momentum (+5.4%)."
     },
     {
@@ -50,38 +50,19 @@
       "momentum_3m": 6.0727317116477275,
       "volatility": 41.001844897878556,
       "avg_volume": 3150062.9,
-      "trailing_pe": 2.0191004,
+      "trailing_pe": 2.0240889,
       "dividend_yield": 0.0,
-      "sentiment_score": 60.0,
-      "article_count": 10,
+      "sentiment_score": 50.0,
+      "article_count": 9,
       "top_headlines": [
         "Tejas Networks Share Price Analysis 2027: Q2, Levels, Risks - Univest",
         "Zambia, Egypt Lead African Equities Rally As Selloffs Hit Nigeria, South Africa - MarketForces Africa",
         "FRA thumbs up for selling 10% stake in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Telecom Egypt posts 5.59% YoY consolidated profit decrease in 9 months - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Egypt revives plans to sell 10% in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+        "Egypt revives plans to sell 10% in Telecom Egypt - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
+        "Telecom Egypt joins consortium for ICE IV development - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 72.8,
+      "score": 72.6,
       "blurb": "Ranks high on strong 3-month momentum (+6.1%) and attractive valuation (P/E 2.0)."
-    },
-    {
-      "ticker": "HRHO.CA",
-      "name": "EFG Hermes Holding",
-      "sector": "Financial Services",
-      "price": 24.899999618530273,
-      "momentum_1m": -3.0373858153276534,
-      "momentum_3m": 1.2195090748312598,
-      "volatility": 30.144346637475305,
-      "avg_volume": 5132720.433333334,
-      "trailing_pe": 8.320463,
-      "dividend_yield": 1.31008485,
-      "sentiment_score": 100.0,
-      "article_count": 1,
-      "top_headlines": [
-        "EFG Holding\u2019s H1 consolidated profit leaps 52.8% YoY - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
-      ],
-      "score": 67.7,
-      "blurb": "Ranks high on strong 3-month momentum (+1.2%) and positive recent news (1 articles)."
     },
     {
       "ticker": "CCAP.CA",
@@ -92,15 +73,32 @@
       "momentum_3m": -19.833562007943407,
       "volatility": 38.73640284410057,
       "avg_volume": 58580133.7,
-      "trailing_pe": 2.7160494,
+      "trailing_pe": 2.75,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
       "article_count": 1,
       "top_headlines": [
         "Market Report: Egypt Bourse gains on minister's vows - mof.gov.eg"
       ],
-      "score": 63.5,
-      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.7)."
+      "score": 63.0,
+      "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 2.8)."
+    },
+    {
+      "ticker": "HRHO.CA",
+      "name": "EFG Hermes Holding",
+      "sector": "Financial Services",
+      "price": 24.899999618530273,
+      "momentum_1m": -3.0373858153276534,
+      "momentum_3m": 1.2195090748312598,
+      "volatility": 30.144346637475305,
+      "avg_volume": 5132720.433333334,
+      "trailing_pe": 8.352714,
+      "dividend_yield": 1.31008485,
+      "sentiment_score": 0.0,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 59.6,
+      "blurb": "Ranks high on strong 3-month momentum (+1.2%) and low price volatility."
     },
     {
       "ticker": "FWRY.CA",
@@ -118,7 +116,7 @@
       "top_headlines": [
         "Fawry sees EGP 1.02B block trading on EGX - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 59.6,
+      "score": 59.5,
       "blurb": "Ranks high on low price volatility and solid recent momentum (+3.9%)."
     },
     {
@@ -133,16 +131,16 @@
       "trailing_pe": 4.105092,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 7,
+      "article_count": 6,
       "top_headlines": [
         "ADIB Egypt stock faces Basel III capital step for two units - AD HOC NEWS",
         "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
         "ADIB\u2019s 1st phase of capital increase subscribed by 93.48% - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "UAE\u2019s ADIB buys additional stake of 2.4% in Egyptian unit - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
-        "Abu Dhabi Islamic Bank - Egypt - S.A.E (ADIB.CA) Seasonal returns chart - Yahoo Finance UK"
+        "Abu Dhabi Islamic Bank - Egypt - S.A.E (ADIB.CA) Seasonal returns chart - Yahoo Finance UK",
+        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English"
       ],
-      "score": 55.7,
-      "blurb": "Ranks high on positive recent news (7 articles) and low price volatility."
+      "score": 55.5,
+      "blurb": "Ranks high on positive recent news (6 articles) and low price volatility."
     },
     {
       "ticker": "TMGH.CA",
@@ -153,14 +151,14 @@
       "momentum_3m": -9.844063975554862,
       "volatility": 28.73036330951414,
       "avg_volume": 2954714.5,
-      "trailing_pe": 7.6416335,
+      "trailing_pe": 7.5816994,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 1,
       "top_headlines": [
         "Talaat Moustafa Group stock: TMG signs 10.73m Omani rial contract - AD HOC NEWS"
       ],
-      "score": 54.6,
+      "score": 55.3,
       "blurb": "Ranks high on solid recent momentum (+6.9%) and low price volatility."
     },
     {
@@ -175,11 +173,9 @@
       "trailing_pe": 3.3239436,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Palm Hills DevelopmentsE (CASE:PHDC) - Stock Analysis - Simply Wall St"
-      ],
-      "score": 54.6,
+      "article_count": 0,
+      "top_headlines": [],
+      "score": 55.1,
       "blurb": "Ranks high on strong trading liquidity and attractive valuation (P/E 3.3)."
     },
     {
@@ -196,29 +192,8 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 54.0,
+      "score": 53.8,
       "blurb": "Ranks high on solid recent momentum (+4.4%) and strong 3-month momentum (+4.3%)."
-    },
-    {
-      "ticker": "ACGC.CA",
-      "name": "Arabian Cement",
-      "sector": "Materials",
-      "price": 13.210000038146973,
-      "momentum_1m": -2.148147865577976,
-      "momentum_3m": -6.444758178382082,
-      "volatility": 44.128051948709,
-      "avg_volume": 601610.9666666667,
-      "trailing_pe": 4.260564,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 3,
-      "top_headlines": [
-        "Arabian Cement stock sets EGP 4.25 dividend for December payment - AD HOC NEWS",
-        "Arabian Cement CompanyE (CASE:ARCC) - Stock Analysis - Simply Wall St",
-        "Arabian Cement sees EGP 1.28B block-trading deal - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
-      ],
-      "score": 52.9,
-      "blurb": "Ranks high on positive recent news (3 articles) and strong 3-month momentum (-6.4%)."
     },
     {
       "ticker": "AMOC.CA",
@@ -229,13 +204,32 @@
       "momentum_3m": -19.48148232919199,
       "volatility": 46.07772074197527,
       "avg_volume": 6848984.066666666,
-      "trailing_pe": 2.8917196,
+      "trailing_pe": 2.9385114,
       "dividend_yield": 8.791208000000001,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 52.6,
+      "score": 53.1,
       "blurb": "Ranks high on a high dividend yield (8.8%) and attractive valuation (P/E 2.9)."
+    },
+    {
+      "ticker": "CIEB.CA",
+      "name": "Credit Agricole Egypt",
+      "sector": "Banks",
+      "price": 22.90999984741211,
+      "momentum_1m": -1.4623662476898502,
+      "momentum_3m": -7.583707134668504,
+      "volatility": 25.224339536028097,
+      "avg_volume": 345629.1666666667,
+      "trailing_pe": 3.9921262,
+      "dividend_yield": 0.0,
+      "sentiment_score": 0.0,
+      "article_count": 1,
+      "top_headlines": [
+        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English"
+      ],
+      "score": 52.6,
+      "blurb": "Ranks high on low price volatility and strong 3-month momentum (-7.6%)."
     },
     {
       "ticker": "SKPC.CA",
@@ -257,25 +251,6 @@
       "blurb": "Ranks high on positive recent news (1 articles) and solid recent momentum (+2.0%)."
     },
     {
-      "ticker": "CIEB.CA",
-      "name": "Credit Agricole Egypt",
-      "sector": "Banks",
-      "price": 22.90999984741211,
-      "momentum_1m": -1.4623662476898502,
-      "momentum_3m": -7.583707134668504,
-      "volatility": 25.224339536028097,
-      "avg_volume": 345629.1666666667,
-      "trailing_pe": 3.9609377,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 1,
-      "top_headlines": [
-        "Egyptian Stock Exchange Sheds 1.3% as EGX30 Closes at 49,005 Points - Sada Elbalad English"
-      ],
-      "score": 52.2,
-      "blurb": "Ranks high on low price volatility and attractive valuation (P/E 4.0)."
-    },
-    {
       "ticker": "RAYA.CA",
       "name": "Raya Holding",
       "sector": "Technology",
@@ -284,15 +259,59 @@
       "momentum_3m": -17.85714285714286,
       "volatility": 45.31459081792464,
       "avg_volume": 6758944.966666667,
-      "trailing_pe": 3.6491227,
+      "trailing_pe": 3.7142856,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 1,
       "top_headlines": [
-        "Raya Holding seeks to offer stake in 3 subsidiaries on EGX: Chairman - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
+        "Raya's $145 Million Cairo Deal Puts a Price on Egypt's Scarcest Data Center Asset - Global Data Center Hub"
       ],
-      "score": 49.8,
-      "blurb": "Ranks high on attractive valuation (P/E 3.6) and strong trading liquidity."
+      "score": 50.1,
+      "blurb": "Ranks high on attractive valuation (P/E 3.7) and strong trading liquidity."
+    },
+    {
+      "ticker": "SWDY.CA",
+      "name": "Elsewedy Electric",
+      "sector": "Industrials",
+      "price": 110.0,
+      "momentum_1m": -5.974867930085037,
+      "momentum_3m": -12.413406156925822,
+      "volatility": 48.47587042090949,
+      "avg_volume": 2110637.033333333,
+      "trailing_pe": 5.7045455,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 7,
+      "top_headlines": [
+        "UAE Investor Reduces Stake in Egypt\u2019s Elsewedy Electric by $106M - UPPERNEWS",
+        "Electra sells 2.5% stake in Elsewedy Electric for EGP 5.76 billion (about AED 390 million) - Utilities Middle East",
+        "Elsewedy Electric stock in focus after Electra stake sale - AD HOC NEWS",
+        "Abu Dhabi investor sells $107 million stake in Egyptian billionaire Elsewedy family's company - Billionaires.Africa",
+        "Our first SPAC moves to open its shares to all investors. Plus: Electra sells 2.5% of Elsewedy Electric for EGP 5.76 bn - EnterpriseAM"
+      ],
+      "score": 48.0,
+      "blurb": "Ranks high on positive recent news (7 articles) and strong 3-month momentum (-12.4%)."
+    },
+    {
+      "ticker": "EGAL.CA",
+      "name": "Egypt Aluminum",
+      "sector": "Materials",
+      "price": 279.0,
+      "momentum_1m": -7.615894039735094,
+      "momentum_3m": -19.84858830052151,
+      "volatility": 34.21229653143462,
+      "avg_volume": 162164.3,
+      "trailing_pe": 2.736325,
+      "dividend_yield": 0.0,
+      "sentiment_score": 100.0,
+      "article_count": 3,
+      "top_headlines": [
+        "Egypt Aluminum stock posts sharp first-quarter profit increase - AD HOC NEWS",
+        "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
+        "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
+      ],
+      "score": 48.0,
+      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (3 articles)."
     },
     {
       "ticker": "ABUK.CA",
@@ -306,34 +325,14 @@
       "trailing_pe": 5.040622,
       "dividend_yield": 10.1608805,
       "sentiment_score": 100.0,
-      "article_count": 2,
+      "article_count": 3,
       "top_headlines": [
+        "Abu Qir Fertilizers stock: Abu Qir 2 restarts after overhaul - AD HOC NEWS",
         "Abu Qir Fertilizers\u2019 profits surge 62% YoY in FY 2022/23 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Abu Qir Fertilizers Boosts Abu Qir 2 Efficiency Amid Gas Supply Pressures - Egypt Oil & Gas"
       ],
-      "score": 47.7,
-      "blurb": "Ranks high on a high dividend yield (10.2%) and positive recent news (2 articles)."
-    },
-    {
-      "ticker": "EGAL.CA",
-      "name": "Egypt Aluminum",
-      "sector": "Materials",
-      "price": 279.0,
-      "momentum_1m": -7.615894039735094,
-      "momentum_3m": -19.84858830052151,
-      "volatility": 34.21229653143462,
-      "avg_volume": 162164.3,
-      "trailing_pe": 2.7443411,
-      "dividend_yield": 0.0,
-      "sentiment_score": 100.0,
-      "article_count": 3,
-      "top_headlines": [
-        "Egypt Aluminum stock posts sharp first-quarter profit increase - AD HOC NEWS",
-        "Egyptian Stock Market Closes Higher Across Board as EGX70 Surges 2.26% - Sada Elbalad English",
-        "Egypt\u2019s FRA Approves 80 EGX100 Stocks for Short Selling - Sada Elbalad English"
-      ],
-      "score": 47.1,
-      "blurb": "Ranks high on attractive valuation (P/E 2.7) and positive recent news (3 articles)."
+      "score": 47.9,
+      "blurb": "Ranks high on a high dividend yield (10.2%) and positive recent news (3 articles)."
     },
     {
       "ticker": "HELI.CA",
@@ -347,7 +346,7 @@
       "trailing_pe": 4.0711465,
       "dividend_yield": 0.0,
       "sentiment_score": 100.0,
-      "article_count": 6,
+      "article_count": 5,
       "top_headlines": [
         "Heliopolis Housing in talks to take part in 600-feddan residential project - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "HHD\u2019s profits leap 522% YoY in Q1 FY2022/2023 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
@@ -355,8 +354,8 @@
         "Heliopolis Housing approves capital increase through bonus shares - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Heliopolis Housing plans EGP 2B residential complex in New Heliopolis - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 46.9,
-      "blurb": "Ranks high on strong trading liquidity and positive recent news (6 articles)."
+      "score": 46.8,
+      "blurb": "Ranks high on strong trading liquidity and positive recent news (5 articles)."
     },
     {
       "ticker": "EFIH.CA",
@@ -372,31 +371,8 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 44.8,
-      "blurb": "Ranks high on strong 3-month momentum (+4.5%) and low price volatility."
-    },
-    {
-      "ticker": "SWDY.CA",
-      "name": "Elsewedy Electric",
-      "sector": "Industrials",
-      "price": 110.0,
-      "momentum_1m": -5.974867930085037,
-      "momentum_3m": -12.413406156925822,
-      "volatility": 48.47587042090949,
-      "avg_volume": 2110637.033333333,
-      "trailing_pe": 5.7045455,
-      "dividend_yield": 0.0,
-      "sentiment_score": 0.0,
-      "article_count": 6,
-      "top_headlines": [
-        "Electra sells 2.5% stake in Elsewedy Electric for EGP 5.76 billion (about AED 390 million) - Utilities Middle East",
-        "Elsewedy Electric stock in focus after Electra stake sale - AD HOC NEWS",
-        "Abu Dhabi investor sells $107 million stake in Egyptian billionaire Elsewedy family's company - Billionaires.Africa",
-        "Our first SPAC moves to open its shares to all investors. Plus: Electra sells 2.5% of Elsewedy Electric for EGP 5.76 bn - EnterpriseAM",
-        "Electra Cuts Elsewedy Electric Stake To 16.37% In $106.1M Share Sale - Forbes Middle East"
-      ],
-      "score": 39.0,
-      "blurb": "Ranks high on strong 3-month momentum (-12.4%)."
+      "score": 44.5,
+      "blurb": "Ranks high on strong 3-month momentum (+4.5%)."
     },
     {
       "ticker": "ISPH.CA",
@@ -414,7 +390,7 @@
       "top_headlines": [
         "Ibnsina Pharma tops Egypt\u2019s drug distributors in H1 with market share of 24% - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633"
       ],
-      "score": 37.2,
+      "score": 37.4,
       "blurb": "Ranks high on attractive valuation (P/E 3.1) and strong trading liquidity."
     },
     {
@@ -431,7 +407,7 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 34.4,
+      "score": 34.7,
       "blurb": "Ranks high on solid recent momentum (+2.7%) and strong trading liquidity."
     },
     {
@@ -448,8 +424,8 @@
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
-      "score": 29.0,
-      "blurb": "Ranks high on strong trading liquidity."
+      "score": 29.1,
+      "blurb": "No single standout factor; ranks mid-pack across the board."
     },
     {
       "ticker": "ORHD.CA",
@@ -480,13 +456,13 @@
       "momentum_3m": -21.00034585803798,
       "volatility": 52.096606850960036,
       "avg_volume": 1016045.9666666667,
-      "trailing_pe": 13.105421,
+      "trailing_pe": 13.145015,
       "dividend_yield": 0.0,
       "sentiment_score": 0.0,
       "article_count": 0,
       "top_headlines": [],
       "score": 27.6,
-      "blurb": "Ranks high on solid recent momentum (-1.1%)."
+      "blurb": "No single standout factor; ranks mid-pack across the board."
     },
     {
       "ticker": "JUFO.CA",
@@ -506,7 +482,7 @@
         "Juhayna discloses dividends payment date for 2022 - \u0622\u0631\u0627\u0628 \u0641\u0627\u064a\u0646\u0627\u0646\u0633",
         "Juhayna stock: EGP 1.73 billion Enmaa farm expansion under way - AD HOC NEWS"
       ],
-      "score": 26.5,
+      "score": 26.6,
       "blurb": "Ranks high on positive recent news (3 articles)."
     }
   ]
